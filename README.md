@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Niaj Mahmud 👋</h1>
+<h1 align="center">Hi, I'm Niaj Mahmud Shuvo 👋</h1>
 <h3 align="center">Flutter Developer</h3>
 <p align="center">📍 Lakshmipur, Bangladesh</p>
 
